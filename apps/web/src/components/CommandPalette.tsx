@@ -1876,7 +1876,7 @@ function OpenCommandPaletteDialog(props: {
     kind: "action",
     value: "action:office",
     searchTerms: ["office", "cats", "agents", "overview", "glance", "who is working"],
-    title: "Open office",
+    title: gt("Open office"),
     icon: <CatIcon className={ITEM_ICON_CLASS} />,
     run: async () => {
       await navigate({ to: "/office" });

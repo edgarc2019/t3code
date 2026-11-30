@@ -316,7 +316,7 @@ const SidebarUtilityMenu = memo(function SidebarUtilityMenu() {
             label={gt("Usage")}
             onClick={handleUsageClick}
           />
-          <SidebarUtilityItem icon={<CatIcon />} label="Office" onClick={handleOfficeClick} />
+          <SidebarUtilityItem icon={<CatIcon />} label={gt("Office")} onClick={handleOfficeClick} />
         </>
       )}
       <SidebarThreadUndoNotice />

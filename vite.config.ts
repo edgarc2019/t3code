@@ -617,6 +617,8 @@ export default defineConfig({
           "**/{test-fixtures,*TestFixtures}.ts",
           "apps/mobile/src/features/development/**",
           "packages/client-runtime/src/rpc/**",
+          // Fork-only Office mode is English-only.
+          "apps/web/src/components/office/**",
         ],
         rules: { "t3code/no-untranslated-copy": "error" },
       },
